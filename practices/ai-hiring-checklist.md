@@ -30,4 +30,4 @@
 ## Decide
 
 - [ ] Decision recorded: approved, approved with conditions, or rejected with reasons.
-- [ ] If approved: inventory entry created, [agent handbook](agent-handbook.md) drafted, first review date set, exit plan written (high tier).
+- [ ] If approved: access granted only to match the scope of authority, with the approver recorded; inventory entry created, [agent handbook](agent-handbook.md) drafted, first review date set, exit plan written (high tier).

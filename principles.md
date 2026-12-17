@@ -24,7 +24,7 @@ That starts with hiring. Nobody hires a person because a vendor gave a good demo
 
 ## 4. Authority is written down
 
-An AI worker may do what its scope of authority says, and nothing else. If no one wrote down whether it may send email to customers, approve a refund or change a record, then it may not. Written authority is what makes review possible, what makes incidents explainable, and what lets the people working next to an AI worker know what to expect from it.
+An AI worker may do what its scope of authority says, and nothing else. If no one wrote down whether it may send email to customers, approve a refund or change a record, then it may not. Written authority is what makes review possible, what makes incidents explainable, and what lets the people working next to an AI worker know what to expect from it. It also gives auditors an evidence trail: an AI worker's actual access should always match its written scope, approved when it starts, updated when its role changes, and removed when it leaves.
 
 ## 5. Measure the work, not the hype
 

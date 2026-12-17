@@ -30,6 +30,8 @@ Each term is defined by its traits, then by what it is not.
 
 **Human impact assessment.** A short record, made when an AI worker is requested, of whose work it will change and how much. *Not* optional, though its depth scales with impact. See [practices](practices/human-impact-assessment.md).
 
+**Joiner, mover, leaver.** The identity and access management pattern, applied to AI workers: access is granted when an AI worker starts, changed when its role changes, and removed when it is retired, each step approved and recorded so that its access always matches its written scope of authority. *Not* the whole AIR lifecycle; it covers access only. See [inventory and ownership](scope/inventory-and-ownership.md#manage-access-as-joiner-mover-and-leaver).
+
 **Knowledge check.** A set of tests an AI worker must pass to show it follows the organization's policy and culture, run on a schedule and on every model, vendor or handbook change. The AI equivalent of annual training quizzes. *Not* the evaluation for a role, which tests whether it can do the work.
 
 **Trigger.** An event that sets off an AIR process, most importantly a change to a person's job description, or work that has changed enough that it should. *Not* the boundary of AIR's scope: the AI workforce still needs managing when nothing is changing.

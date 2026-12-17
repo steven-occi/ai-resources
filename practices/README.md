@@ -12,6 +12,7 @@ These are working artifacts: templates, checklists and runbooks. **Each is an ex
 | [AI incident postmortem](incident-postmortem.md) | After an AI incident or near miss | Performance and incidents |
 | [Starting points](starting-points.md) | Setting your first risk tiers, deadlines and review cadences | All |
 | [AIR Lead job description](../role/example-job-description.md) | Hiring or defining the AIR Lead role | Role |
+| [Role change runbook](role-change-runbook.md) | Changing an AI worker's role, scope, model or access | Inventory and ownership |
 | [Offboarding runbook](offboarding-runbook.md) | Retiring an AI worker | Resilience |
 
 Contributions of new practices, and of versions adapted for particular industries or sizes of organization, are welcome. See [CONTRIBUTING](../CONTRIBUTING.md).

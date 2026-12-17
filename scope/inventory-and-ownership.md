@@ -73,6 +73,16 @@ Every AI worker works under an **agent handbook**, written for both the AI worke
 
 Like guidance for employees in a large company, it is layered. Every AI worker gets the same organization handbook, owned by AIR. Functions with their own rules add a function handbook: government sales and medical engineering in the same company follow very different specialized policy. Each role adds a role handbook with its tasks, standard, training material and scope of authority. Lower layers can make rules stricter, never looser. See the [agent handbook template](../practices/agent-handbook.md).
 
+### Manage access as joiner, mover and leaver
+
+Identity and access management already has a pattern for people: **joiner, mover, leaver**. Access is granted when someone starts, changed when their role changes, and removed when they leave, and each step is approved and recorded. Apply the same pattern to every AI worker's access, so its technical permissions always match its written scope of authority.
+
+- **Joiner.** Access is granted only after approval, only to what the scope of authority allows, with a record of who approved it.
+- **Mover.** When an AI worker's role, scope, model or data sources change, its access changes with them, through the same approval. Re-evaluate as the change requires. This is the step most often skipped: access granted for one job quietly stays for the next.
+- **Leaver.** When an AI worker is retired, all of its access is removed and the removal is recorded. See the [offboarding runbook](../practices/offboarding-runbook.md).
+
+This turns principle 4, "authority is written down", into something an auditor can test. Access reviews such as those in a SOC 2 examination ask exactly these questions: who approved this access, does it match a documented role, and was it removed when the job ended. Management system standards such as ISO/IEC 42001 expect the same kind of documented, repeatable control. Joiner, mover, leaver covers access only. It is one part of AIR's lifecycle, not the whole of it.
+
 ### Tie ownership to the people process
 
 When someone leaves or changes role, HR's offboarding or transfer process asks: does this person own any AI workers? If yes, ownership moves first. This single check prevents most orphaned AI workers.
